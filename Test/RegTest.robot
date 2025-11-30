@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation           test case for Registration_Contact List App
-Resource                Resources/PageObjects/KeywordDefinitionFiles/Registrationkeywords.robot
+Resource                C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/Registrationkeywords.robot
 Resource                C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/login.robot
 Resource                C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/commonkeywordsadhoc.robot
 Test Setup              launch Application
@@ -17,4 +17,5 @@ Test Registration
     Input Email
     Input Password
     Click Submit button
+    sleep                           3s
     wait until page contains        Contact List
