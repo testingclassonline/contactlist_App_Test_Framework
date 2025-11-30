@@ -1,8 +1,8 @@
 *** Settings ***
 Documentation               Co-related Keywords for Contact List App
 Library                     SeleniumLibrary
-Variables                   C:/testing projects/Robot Framework Project/contactlist_App_Test_Framework/Resources/PageObjects/Locators/Registration locator.py
-Variables                   C:/testing projects/Robot Framework Project/contactlist_App_Test_Framework/Resources/PageObjects/TestData/RegistrationTestData.py
+Variables                   C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/Locators/Registration locator.py
+Variables                   C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/TestData/RegistrationTestData.py
 
 
 

@@ -1,39 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2025-11-29T19:12:53.216818" rpa="false" schemaversion="5">
-<suite id="s1" name="E2E" source="C:\Development\Robot_Scripts\contactlist_App_Test_Framework\test\E2E\e2e.robot">
-<test id="s1-t1" name="Test that user canot login with invalid credential" line="10">
-<kw name="Launch Application" type="SETUP">
-<msg time="2025-11-29T19:12:53.264762" level="FAIL">No keyword with name 'Launch Application' found.</msg>
-<status status="FAIL" start="2025-11-29T19:12:53.264506" elapsed="0.000324">No keyword with name 'Launch Application' found.</status>
+<robot generator="Robot 7.3.2 (Python 3.13.2 on win32)" generated="2025-11-30T19:15:26.630850" rpa="false" schemaversion="5">
+<suite id="s1" name="RegTest" source="C:\Development\Robot_Scripts\contactlist_App_Test_Framework\test\RegTest.robot">
+<test id="s1-t1" name="Test Registration" line="12">
+<kw name="Launch Application" owner="commonkeywordsadhoc" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:26.963081" level="INFO">Opening browser 'chrome' to base url 'about:blank'.</msg>
+<msg time="2025-11-30T19:15:27.055800" level="WARN">The chromedriver version (140.0.7339.185) detected in PATH at C:\bin\chromedriver.exe might not be compatible with the detected chrome version (141.0.7390.108); currently, chromedriver 141.0.7390.122 is recommended for chrome 141.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>about:blank</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-30T19:15:26.962855" elapsed="1.359585"/>
 </kw>
-<kw name="Exist Application" type="TEARDOWN">
-<msg time="2025-11-29T19:12:53.266127" level="FAIL">No keyword with name 'Exist Application' found.</msg>
-<status status="FAIL" start="2025-11-29T19:12:53.266020" elapsed="0.000199">No keyword with name 'Exist Application' found.</status>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:28.323391" level="INFO">Opening url 'https://thinking-tester-contact-list.herokuapp.com/'</msg>
+<arg>${ApplicationURL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-30T19:15:28.323019" elapsed="1.081263"/>
 </kw>
-<doc>Validate that invalid user can not login</doc>
-<tag>001</tag>
-<status status="FAIL" start="2025-11-29T19:12:53.261429" elapsed="0.005258">Setup failed:
-No keyword with name 'Launch Application' found.
-
-Also teardown failed:
-No keyword with name 'Exist Application' found.</status>
+<status status="PASS" start="2025-11-30T19:15:26.962235" elapsed="2.442232"/>
+</kw>
+<kw name="Click on signup button" owner="Registrationkeywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:29.405907" level="INFO">Clicking button '//button[@id='signup']'.</msg>
+<arg>${signupbuttonlocator}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:29.405370" elapsed="0.456074"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:29.404997" elapsed="0.457116"/>
+</kw>
+<kw name="Input Firstname" owner="Registrationkeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FirstNamelocator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-30T19:15:29.864521" elapsed="0.041479"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:29.906557" level="INFO">Typing text 'Anthony' into text field '//input[@id='firstName']'.</msg>
+<arg>${FirstNamelocator}</arg>
+<arg>${firstname_reg}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:29.906188" elapsed="0.109722"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:29.863377" elapsed="0.153068"/>
+</kw>
+<kw name="Input Lastname" owner="Registrationkeywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:30.017500" level="INFO">Typing text 'Ogbechie' into text field '//input[@id='lastName']'.</msg>
+<arg>${LastNamelocator}</arg>
+<arg>${lastname_reg}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:30.017264" elapsed="0.097821"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:30.016957" elapsed="0.098424"/>
+</kw>
+<kw name="Input Email" owner="Registrationkeywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:30.116702" level="INFO">Typing text 'anthoch23@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${Emaillocator}</arg>
+<arg>${email_reg}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:30.116418" elapsed="0.097386"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:30.115863" elapsed="0.098073"/>
+</kw>
+<kw name="Input Password" owner="Registrationkeywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:30.214801" level="INFO">Typing text '123456789' into text field '//input[@id='password']'.</msg>
+<arg>${Passwordlocator}</arg>
+<arg>${password_reg}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:30.214541" elapsed="0.077775"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:30.214246" elapsed="0.078244"/>
+</kw>
+<kw name="Click Submit button" owner="Registrationkeywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-11-30T19:15:30.293399" level="INFO">Clicking button '//button[@id='submit']'.</msg>
+<arg>${SubmmitButtonLocator}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-30T19:15:30.293169" elapsed="0.135648"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:30.292843" elapsed="0.136087"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-30T19:15:33.429611" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-30T19:15:30.429151" elapsed="3.000582"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Contact List</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-30T19:15:33.430042" elapsed="0.014204"/>
+</kw>
+<kw name="Exit Application" owner="commonkeywordsadhoc" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-30T19:15:33.444993" elapsed="2.244454"/>
+</kw>
+<status status="PASS" start="2025-11-30T19:15:33.444744" elapsed="2.244844"/>
+</kw>
+<doc>Validate that users can register successfully</doc>
+<status status="PASS" start="2025-11-30T19:15:26.961521" elapsed="8.728300"/>
 </test>
-<doc>Contact List</doc>
-<status status="FAIL" start="2025-11-29T19:12:53.218453" elapsed="0.049557"/>
+<doc>test case for Registration_Contact List App</doc>
+<status status="PASS" start="2025-11-30T19:15:26.632270" elapsed="9.058330"/>
 </suite>
 <statistics>
 <total>
-<stat pass="0" fail="1" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
-<stat pass="0" fail="1" skip="0">001</stat>
 </tag>
 <suite>
-<stat name="E2E" id="s1" pass="0" fail="1" skip="0">E2E</stat>
+<stat name="RegTest" id="s1" pass="1" fail="0" skip="0">RegTest</stat>
 </suite>
 </statistics>
 <errors>
-<msg time="2025-11-29T19:12:53.259760" level="ERROR">Error in file 'C:\Development\Robot_Scripts\contactlist_App_Test_Framework\test\E2E\e2e.robot' on line 3: Resource file 'C:\Test_framework_development\Robootframeworkscript\contactlist_App_Test_Framework\Resources\PageObjects\KeywordDefinitionFiles\commonKeywords.robot' does not exist.</msg>
-<msg time="2025-11-29T19:12:53.260176" level="ERROR">Error in file 'C:\Development\Robot_Scripts\contactlist_App_Test_Framework\test\E2E\e2e.robot' on line 4: Resource file 'C:\Test_framework_development\Robootframeworkscript\contactlist_App_Test_Framework\Resources\PageObjects\KeywordDefinitionFiles\invalidlog.robot' does not exist.</msg>
+<msg time="2025-11-30T19:15:27.055800" level="WARN">The chromedriver version (140.0.7339.185) detected in PATH at C:\bin\chromedriver.exe might not be compatible with the detected chrome version (141.0.7390.108); currently, chromedriver 141.0.7390.122 is recommended for chrome 141.*, so it is advised to delete the driver in PATH and retry</msg>
 </errors>
 </robot>
