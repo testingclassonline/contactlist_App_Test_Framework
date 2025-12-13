@@ -1,7 +1,7 @@
 *** Settings ***
 Documentation    Test cases suite for ontact list Application
-Resource         C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/login.robot
-Resource         C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/commonkeywordsadhoc.robot
+Resource          C:/Test_framework_development/Robootframeworkscript/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/login.robot
+Resource         C:/Test_framework_development/Robootframeworkscript/contactlist_App_Test_Framework/Resources/PageObjects/KeywordDefinitionFiles/commonkeywordsadhoc.robot
 Test Setup          launch Application
 Test Teardown       Exit Application
 

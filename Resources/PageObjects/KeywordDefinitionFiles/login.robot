@@ -1,7 +1,7 @@
 *** Settings ***
 Library     SeleniumLibrary
-Variables   C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/Locators/Loginlocators.py
-Variables   C:/Development/Robot_Scripts/contactlist_App_Test_Framework/Resources/PageObjects/TestData/LogintestData.py
+Variables   C:/Test_framework_development/Robootframeworkscript/contactlist_App_Test_Framework/Resources/PageObjects/Locators/Loginlocators.py
+Variables   C:/Test_framework_development/Robootframeworkscript/contactlist_App_Test_Framework/Resources/PageObjects/TestData/LogintestData.py
 
 
 *** Keywords ***
@@ -13,4 +13,7 @@ Enter Login Password
 
 Click Login Button
     click button    ${SubmitButtonLocator}
-
+Login Process
+    Enter Login Username
+    Enter Login Password
+    Click Login Button
